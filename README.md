@@ -5,9 +5,6 @@
   <p>AI-Powered Language Learning Platform</p>
 </div>
 
-# Elanteri
-
-### Read. Translate. Evolve.
 
 An AI-powered language learning platform combining literature,
 active translation and personalized learning experiences.
