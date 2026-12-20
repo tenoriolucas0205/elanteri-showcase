@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="assets/logo.png" width="150" alt="Elanteri Logo"/>
+  <h1>Elanteri</h1>
+  <h3>Read. Translate. Evolve.</h3>
+  <p>AI-Powered Language Learning Platform</p>
+</div>
+
 # Elanteri
 
 ### Read. Translate. Evolve.
