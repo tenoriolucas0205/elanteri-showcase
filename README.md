@@ -71,7 +71,42 @@ The platform is being developed around the following features:
 - Secure user authentication
 
 ---
+---
 
+## 📱 Application Showcase
+
+Real screenshots from the current development build.
+
+### Product Experience
+
+<p align="center">
+  <img src="screenshots/home.jpg" width="30%" alt="Home"/>
+  <img src="screenshots/library.jpg" width="30%" alt="Library"/>
+  <img src="screenshots/translation.jpg" width="30%" alt="Translation"/>
+</p>
+
+### Language Academy
+
+<p align="center">
+  <img src="screenshots/academy.jpg" width="30%" alt="Academy"/>
+  <img src="screenshots/lesson.jpg" width="30%" alt="Grammar Lesson"/>
+  <img src="screenshots/vocabulary.jpg" width="30%" alt="Vocabulary"/>
+</p>
+
+### Learning Analytics
+
+<p align="center">
+  <img src="screenshots/progress.jpg" width="35%" alt="Learning Analytics"/>
+</p>
+
+The application combines a literature-inspired design
+system with structured language learning, interactive
+translation and performance analytics.
+
+Screenshots represent the current development build.
+Some features and data are provided in preview mode.
+
+---
 ## Technology Stack
 
 ### Backend
